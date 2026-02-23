@@ -1,0 +1,32 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Playfair+Display:wght@400;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-charcoal antialiased;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  .heading-lg {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl font-bold;
+  }
+  .heading-md {
+    @apply font-display text-3xl md:text-4xl font-semibold;
+  }
+  .btn-primary {
+    @apply bg-charcoal text-white px-6 py-3 rounded-full hover:bg-gold hover:text-charcoal transition-all duration-300 shadow-md hover:shadow-lg;
+  }
+  .btn-outline {
+    @apply border-2 border-charcoal text-charcoal px-6 py-3 rounded-full hover:bg-charcoal hover:text-white transition-all duration-300;
+  }
+}
